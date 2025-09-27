@@ -1,0 +1,88 @@
+body{
+    background-color:#e6eff6;
+}
+header{
+    size: 50%;
+    background-color: aliceblue; 
+    padding:30px; 
+    width: 50%; 
+    margin: 10% 0 0 25%;
+    border-radius: 15px; 
+}
+
+h2{
+    color:hsl(179, 62%, 43%);
+}
+
+h3{
+    color: hsl(71, 73%, 54%);
+}
+
+.texto_cabecalho{
+    color: hsl(218, 22%, 67%);
+    line-height: 25px;
+}
+
+.cards{
+    display: flex;
+    margin: 0% 0 0 25%;
+    border-radius: 15px;
+    width: 192%;
+}
+
+.card1{
+    background-color: #2bb3b1;
+    padding: 2%;
+    width: 10%;
+}
+
+.cabecalho{
+    color: #e6eff6;
+    font-weight: bolder;
+}
+
+.texto_29{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.t29{
+    font-size: x-large;
+    color: aliceblue;  
+    font-weight: bolder;  
+}
+
+.tt{
+    font-size: medium;
+    color: hsl(204, 43%, 93%);
+    font-size: medium;
+    font-style: initial;
+}
+
+.butao{
+    background-color:  hsl(71, 73%, 54%);
+    color: #ffffff;
+    padding: 5%;
+    width: 80%;
+    text-align: center;
+    border-radius: 3%;
+    margin-top: 40px;
+}
+
+.texto{
+    margin-top: -15px;
+    color: #e6eff6;
+}
+
+.card2{
+    background-color: #4abebd;
+    width: 10%;
+    padding: 2%;
+}
+
+.texto2{
+    width: 200px;
+    color:hsla(203, 44%, 93%, 0.683);
+    line-height: 20px;    
+}
